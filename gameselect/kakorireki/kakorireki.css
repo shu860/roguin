@@ -1,0 +1,214 @@
+body {
+  background-image: url('background.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  position: relative; /* スコアボックスをページの四隅に配置するために親要素にrelativeを指定 */
+}
+
+h1 {
+  text-align: center;
+  color: #0277bd;
+}
+
+.score-box {
+  position: fixed;
+  width: 300px;
+  background: #ffffff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  border-radius: 8px;
+  overflow-y: auto;
+  max-height: 300px; /* 高さを制限 */
+  z-index: 10; /* 他の要素より手前に表示 */
+}
+
+.score-box h2 {
+  text-align: center;
+  color: #0277bd;
+}
+
+.top-right {
+  top: 120px;
+  right: 200px;
+}
+
+.top-left {
+  top: 120px;
+  left: 200px;
+}
+
+.bottom-right {
+  bottom: 120px;
+  right: 200px;
+}
+
+.bottom-left {
+  bottom: 120px;
+  left: 200px;
+}
+
+table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  text-align: center;
+}
+
+th {
+  background-color: #b3e5fc;
+  color: #01579b;
+}
+
+.buttons {
+  width: 80%;
+  margin: 0 auto 40px auto;
+  text-align: center;
+  position: relative;
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  color: white;
+  background-color: #6FB98E;
+  padding: 12px 30px;
+  font-size: 20px;
+  text-decoration: none;
+  border: none;
+  outline: none;
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  border-radius: 6px;
+}
+
+.back-button img {
+  width: 30px;
+  height: auto;
+  margin-right: 8px;
+}
+
+.back-button:hover {
+  background-color: #5ea27e;
+}
+
+.username-display {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #01579b;
+}
+
+
+.max-score {
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #d32f2f;
+  text-align: center;
+}
+
+/* 最高スコア行 */
+.max-score-row {
+  background-color: #fff8c4; /* 薄い黄色で目立たせる */
+  font-weight: bold;
+  color: #d32f2f; /* 赤字 */
+  text-align: center;
+}
+
+
+@media screen and (max-width: 768px) {
+  .score-box {
+    position: static;
+    width: 90%;
+    margin: 10px auto;
+  }
+}
+
+.difficulty-buttons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.difficulty-btn {
+  padding: 6px 12px;
+  border: none;
+  background-color: #b3e5fc;
+  color: #01579b;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.difficulty-btn.active,
+.difficulty-btn:hover {
+  background-color: #0277bd;
+  color: white;
+}
+
+/* ===== タブレット用レイアウト (1024px以下) ===== */
+@media screen and (max-width: 1024px) {
+  .score-box {
+    position: static;           /* 固定を解除して通常フローに戻す */
+    width: 80%;                 /* 幅を広げる */
+    margin: 20px auto;          /* 中央揃え */
+    max-height: none;           /* 高さ制限を解除（必要なら） */
+  }
+
+  .top-right, .top-left, .bottom-right, .bottom-left {
+    top: auto;
+    bottom: auto;
+    left: auto;
+    right: auto;
+  }
+}
+
+/* ===== スマホ用レイアウト (600px以下) ===== */
+@media screen and (max-width: 600px) {
+  .score-box {
+    position: static;
+    width: 95%;
+    margin: 15px auto;
+    max-height: none;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .back-button {
+    font-size: 16px;
+    padding: 10px 20px;
+    bottom: 10px;
+    left: 10px;
+  }
+
+  .difficulty-btn {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  th, td {
+    font-size: 14px;
+    padding: 6px 4px;
+  }
+
+  .username-display,
+  .max-score {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,80 @@
+﻿body {
+  margin: 0;
+  background-color: #f5faff;
+  font-family: 'Arial', sans-serif;
+}
+
+.registrationButton {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.registrationButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.registrationButton:active {
+  transform: translateY(-1px) scale(0.96);
+}
+
+.container {
+  max-width: 600px;
+  margin: 100px auto 0;
+  text-align: center;
+  padding: 20px;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+input {
+  font-size: 2rem;
+  width: 80%;
+  padding: 15px;
+  margin: 15px 0;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+}
+
+.dog {
+  width: 100px;
+  height: 100px;
+  margin-top: 20px;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+.button {
+  padding: 20px 60px;
+  font-size: 1.8rem;
+  background-color: #4f93ce;
+  color: white;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.button:active {
+  transform: translateY(-1px) scale(0.96);
+}

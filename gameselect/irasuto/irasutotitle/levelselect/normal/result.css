@@ -1,0 +1,81 @@
+/* 全体のスタイル */
+body {
+  font-family: 'Comic Sans MS', sans-serif;
+  background-color: #E0F7FA; /* 明るい水色 */
+  text-align: center;
+  padding: 20px;
+  color: #333;
+}
+
+#result {
+  background-color: #B3E5FC;
+  padding: 40px;
+  border-radius: 15px;
+  width: 60%;
+  margin: 0 auto;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 48px;
+  color: #0288D1;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 32px;
+  color: #0277BD; /* より濃い青色（スコア） */
+  font-weight: bold;
+}
+
+#game-congratulation {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;  /* 上の余白を追加 */
+  margin-bottom: 30px; /* ボタンとの重なり防止 */
+  display: inline-block;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+#game-congratulation img {
+  max-width: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* ボタンを横並びにする */
+.buttons {
+  display: flex;
+  justify-content: center; /* ボタンを中央に配置 */
+  gap: 20px; /* ボタン間の隙間 */
+}
+
+/* 各ボタンのスタイル */
+button {
+  background-color: #6FB98E;
+  color: white;
+  border: none;  /* ボタンの枠線を削除 */
+  padding: 15px 30px;
+  font-size: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  outline: none; /* フォーカス時のアウトラインを消す */
+  margin-top: 10px; /* ボタンの上の余白 */
+  margin-bottom: 10px; /* ボタンの下の余白 */
+}
+
+@media (min-width: 600px) {
+  button {
+    width: auto; /* 幅を自動に設定 */
+  }
+}
+
+button:hover {
+  background-color: #5ea27e; /* 少し濃いオレンジ */
+}
+
+button:focus {
+  outline: none; /* フォーカス時のアウトラインを消す */
+}

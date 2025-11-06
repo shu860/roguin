@@ -1,0 +1,99 @@
+﻿/* 全体の背景・レイアウト */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffe0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    margin: 0;
+}
+
+/* リザルト画面のコンテナ */
+.result-container {
+    background-color: #f0f8ff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 25px 30px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    max-width: 480px;
+    width: 90%;
+}
+
+/* タイトル */
+.result-title {
+    font-size: 2.4em;
+    margin-bottom: 12px;
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+/* 「お疲れ様です！」のメッセージ */
+.result-message {
+    font-size: 2em;
+    margin-bottom: 35px;
+    color: #008080;
+    font-weight: 600;
+}
+
+/* 詳細結果 */
+#result-details {
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    color: #34495e;
+}
+
+/* コメント部分 */
+#result-comment {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #2980b9;
+    margin-bottom: 35px;
+}
+
+/* ボタンの親コンテナ */
+.button-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+/* ボタンの共通スタイル */
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 18px 0;
+    font-size: 1.3em;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    flex: 1;
+    white-space: nowrap;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ホバー・アクティブ時 */
+button:hover,
+button:focus {
+    background-color: #217346;
+    outline: none;
+}
+
+button:active {
+    background-color: #1b5e2a;
+}
+
+/* 難易度選択ボタンも同じ緑系に */
+.difficulty-button {
+    background-color: #4CAF50;
+}
+
+.difficulty-button:hover,
+.difficulty-button:focus {
+    background-color: #217346;
+}
+
+.difficulty-button:active {
+    background-color: #1b5e2a;
+}

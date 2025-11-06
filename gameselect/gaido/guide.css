@@ -1,0 +1,228 @@
+﻿/* ==== ガイドモーダル ==== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url('gaidohaikei.png');
+  background-size: cover;         /* 画面いっぱいに拡大 */
+  background-position: center;    /* 常に中央を基準に */
+  background-repeat: no-repeat;   /* 繰り返さない */
+  background-attachment: fixed;   /* スクロールしても背景固定 */
+  font-family: "Arial", sans-serif;
+}
+
+.guide-modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.guide-content {
+  background: white;
+  width: 90%;
+  max-width: 700px;
+  margin: 5% auto;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+.guide-text {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.guide-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  border-radius: 12px;
+}
+
+.nav-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: #444;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+.prev-btn { left: -50px; }
+.next-btn { right: -50px; }
+.nav-btn:hover { background: #666; }
+
+.dots {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ccc;
+}
+.dot.active { background: #333; }
+
+/* ==== ゲーム選択ボタン ==== */
+.corner-btn {
+  position: absolute;
+  width: 240px;
+  height: 80px;
+  background-color: #4caf50;
+  color: white;
+  font-size: 1.4rem;
+  text-align: center;
+  line-height: 80px;
+  border-radius: 16px;
+  text-decoration: none;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+}
+.corner-btn:hover {
+  background-color: #45a049;
+}
+
+/* ==== ボタン配置 ==== */
+.top-left {
+  top: 35%;
+  left: 25%;
+  transform: translate(-50%, -50%);
+}
+.top-right {
+  top: 35%;
+  right: 25%;
+  transform: translate(50%, -50%);
+}
+.bottom-left {
+  bottom: 35%;
+  left: 25%;
+  transform: translate(-50%, 50%);
+}
+.bottom-right {
+  bottom: 35%;
+  right: 25%;
+  transform: translate(50%, 50%);
+}
+
+/* ==== 過去履歴ボタン（緑・小さく） ==== */
+.kakorireki-btn {
+  bottom: 30px;
+  left: 30px;
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 24px;
+  font-size: 1rem;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+.kakorireki-btn:hover {
+  background-color: #45a049;
+}
+
+/* ==== 名前登録ボタン（中央・緑） ==== */
+.nametouroku-btn {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #4caf50;
+  color: white;
+  padding: 14px 40px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.nametouroku-btn:hover {
+  background-color: #45a049;
+}
+
+/* ==== 設定ボタン（右下・大きく・緑） ==== */
+.setting-btn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  padding: 18px 36px;
+  background-color: #4caf50;
+  color: white;
+  font-size: 1.4rem;
+  border-radius: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+  text-align: center;
+}
+.setting-btn:hover {
+  background-color: #45a049;
+}
+
+/* ==== 戻るボタン（中央下・大きく・青） ==== */
+.back-btn {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #2196f3;
+  color: white;
+  padding: 18px 40px;
+  font-size: 1.4rem;
+  border-radius: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.back-btn:hover {
+  background-color: #1976d2;
+}
+
+/* ==== スマホ対応 ==== */
+@media (max-width: 600px) {
+  .corner-btn {
+    width: 180px;
+    height: 64px;
+    line-height: 64px;
+    font-size: 1.1rem;
+  }
+
+  .top-left { top: 30%; left: 30%; }
+  .top-right { top: 30%; right: 30%; }
+  .bottom-left { bottom: 30%; left: 30%; }
+  .bottom-right { bottom: 30%; right: 30%; }
+
+  .kakorireki-btn {
+    left: 15px;
+    bottom: 20px;
+    padding: 8px 18px;
+    font-size: 0.95rem;
+  }
+  .setting-btn {
+    right: 15px;
+    bottom: 15px;
+    padding: 16px 32px;
+    font-size: 1.2rem;
+  }
+  .back-btn {
+    bottom: 10px;
+    padding: 16px 36px;
+    font-size: 1.2rem;
+  }
+}

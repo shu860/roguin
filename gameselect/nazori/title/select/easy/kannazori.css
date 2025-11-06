@@ -1,0 +1,222 @@
+﻿/* 全体のスタイル設定 */
+body {
+  background: linear-gradient(135deg, #fceabb, #f8b500); /* グラデーション背景 */
+  font-family: 'Comic Sans MS', cursive, sans-serif; /* ポップなフォント */
+  display: flex; /* 子要素を縦に並べるためのflexbox */
+  flex-direction: column;
+  align-items: center; /* 中央揃え */
+  margin: 0; /* 余白なし */
+  padding: 20px 0; /* 上下に少し余白 */
+  height: 100vh; /* 画面全体の高さに合わせる */
+  overflow: hidden; /* スクロールを防止 */
+  user-select: none; /* テキストの選択を無効化 */
+  touch-action: none; /* タッチ操作のデフォルト動作を無効化（スマホ対策） */
+}
+
+/* ステータスバー（タイマーとスコア） */
+#status-bar {
+  width: 90vw; /* ビューポート幅の90% */
+  max-width: 1200px; /* 最大幅を制限 */
+  display: flex; /* タイマーとスコアを横並びにする */
+  justify-content: space-between; /* 両端に配置 */
+  margin-bottom: 10px;
+  z-index: 1000; /* 最前面に表示 */
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%); /* 中央に配置 */
+}
+
+/* タイマーとスコアの共通スタイル */
+#timer, #score {
+  font-size: 2vw; /* 画面幅に応じた文字サイズ */
+  font-weight: bold; /* 太字 */
+  background: linear-gradient(45deg, #ff6f61, #ffb347); /* オレンジ系のグラデ背景 */
+  color: white; /* 文字色 */
+  padding: 10px 25px; /* 内側の余白 */
+  border-radius: 50px; /* 角を丸く */
+  user-select: none; /* テキスト選択禁止 */
+  pointer-events: none; /* クリックなどの操作を無効にする */
+  box-shadow: 0 0 10px rgba(255,111,97,0.8); /* 光る影の演出 */
+  text-shadow: 1px 1px 2px #600000; /* 文字に影をつけて見やすく */
+}
+
+/* ゲーム画面全体のコンテナ */
+#game-container {
+  position: relative;
+  width: 90vw;
+  max-width: 1200px;
+  height: calc(100vh - 120px); /* ステータスバーなどを引いた残りの高さ */
+  background: #fff8dc; /* 薄いベージュ背景 */
+  border: 5px solid #ff9933; /* オレンジ色の枠線 */
+  border-radius: 20px;
+  box-shadow: 0 0 20px 5px rgba(255, 153, 51, 0.6); /* 外側に光るような影 */
+  overflow: hidden; /* はみ出す部分を隠す */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 80px; /* 上に少し余白を追加 */
+}
+
+/* ゲーム終了メッセージのオーバーレイ */
+#end-message {
+  position: fixed; /* 画面全体に固定 */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7); /* 半透明の黒背景 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999; /* ステータスバーの下だが最前面に近い */
+  visibility: hidden; /* 最初は非表示 */
+}
+
+/* 終了メッセージの中身 */
+#end-message-box {
+  background-color: white;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 32px;
+  color: #cc3300; /* 濃い赤文字 */
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5); /* 黒の影で浮き上がり感 */
+  animation: fadeIn 1s ease-out; /* フェードインアニメーション */
+}
+
+/* フェードインのアニメーション定義 */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.7); /* 小さくしてから */
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1); /* 元の大きさに拡大 */
+  }
+}
+
+/* 非表示にするためのユーティリティクラス */
+.hidden {
+  display: none;
+}
+
+/* 背景に固定表示される画像（動かない） */
+.fixed-image {
+  position: absolute;
+  z-index: 0; /* 一番奥に表示 */
+  user-select: none;
+  pointer-events: none; /* クリックなどを無効化 */
+  width: auto;
+  height: auto;
+  max-width: 150px;
+  max-height: 150px;
+}
+
+/* タブレット向けスタイル調整（画面幅1024px以下） */
+@media (max-width: 1024px) {
+  .fixed-image {
+    max-width: 130px;
+    max-height: 130px;
+    font-size: 3vw;
+  }
+}
+
+/* スマートフォン向けスタイル調整（画面幅480px以下） */
+@media (max-width: 480px) {
+  .fixed-image {
+    max-width: 100px;
+    max-height: 100px;
+    font-size: 4vw;
+  }
+}
+
+/* ユーザーが動かせる画像（なぞり対象） */
+.movable-image {
+  position: absolute;
+  width: 6vw;
+  height: 6vw;
+  max-width: 100px;
+  max-height: 100px;
+  cursor: pointer; /* マウスカーソルをポインターに */
+  z-index: 2; /* 前面に表示 */
+  border-radius: 50%; /* 丸く表示 */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* 浮き上がる影 */
+  transition: transform 0.3s ease; /* アニメーション付きの変形 */
+  user-select: none; /* テキスト選択を無効に */
+}
+
+/* タブレット向けの調整 */
+@media (max-width: 1024px) {
+  .movable-image {
+    width: 8vw;
+    height: 8vw;
+  }
+
+  #timer, #score {
+    font-size: 1.8rem; /* 文字サイズを少し大きく */
+    padding: 8px 20px;
+  }
+
+  #game-container {
+    height: calc(100vh - 120px);
+  }
+
+  #status-bar {
+    width: 90vw;
+    font-size: 4vw;
+  }
+}
+
+/* スマホ向けの調整 */
+@media (max-width: 480px) {
+  .movable-image {
+    width: 10vw;
+    height: 10vw;
+  }
+
+  #timer, #score {
+    font-size: 1.2rem;
+    padding: 6px 12px;
+  }
+
+  #game-container {
+    height: calc(100vh - 100px);
+  }
+
+  #staus-bar {
+    font-size: 5vw;
+  }
+}
+
+#start-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  font-size: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  cursor: pointer;
+}
+
+#countdown {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 6em;
+  color: white;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.buttons {
+  overflow: hidden;
+}
+

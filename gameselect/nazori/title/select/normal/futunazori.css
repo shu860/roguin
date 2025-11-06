@@ -1,0 +1,183 @@
+﻿body {
+  background: linear-gradient(135deg, #fceabb, #f8b500);
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 20px 0;
+  height: 100vh;
+  overflow: hidden;
+  user-select: none;
+  touch-action: none;
+}
+
+#status-bar {
+  width: 90vw;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  z-index: 1000;
+  position : absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%); /* 中央揃え */
+}
+
+#timer, #score {
+  font-size: 2vw;
+  font-weight: bold;
+  background: linear-gradient(45deg, #ff6f61, #ffb347);
+  color: white;
+  padding: 10px 25px;
+  border-radius: 50px;
+  user-select: none;
+  pointer-events: none;
+  box-shadow: 0 0 10px rgba(255,111,97,0.8);
+  text-shadow: 1px 1px 2px #600000;
+}
+
+#game-container {
+  position: relative;
+  width: 90vw;
+  max-width: 1200px;
+  height: calc(100vh - 120px);
+  background: #fff8dc;
+  border: 5px solid #ff9933;
+  border-radius: 20px;
+  box-shadow: 0 0 20px 5px rgba(255, 153, 51, 0.6);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 80px;
+}
+
+#end-message {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  visibility: hidden;
+}
+
+#end-message-box {
+  background-color: white;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 32px;
+  color: #cc3300;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+.fixed-image {
+  position: absolute;
+  z-index: 0;
+  user-select: none;
+  pointer-events: none;
+  width: auto;
+  height: auto;
+  max-width: 150px;
+  max-height: 150px;
+}
+
+/* タブレット向け（～1024px） */
+@media (max-width: 1024px) {
+  .fixed-image {
+    max-width: 130px;
+    max-height: 130px;
+    font-size : 3vw;
+  }
+}
+
+/* スマホ向け（～480px） */
+@media (max-width: 480px) {
+  .fixed-image {
+    max-width: 100px;
+    max-height: 100px;
+    font-size: 4vw;
+  }
+}
+
+.movable-image {
+  position: absolute;
+  width: 6vw;
+  height: 6vw;
+  max-width : 100px;
+  max-height : 100px;
+  cursor: pointer;
+  z-index: 2;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  user-select: none;
+}
+
+@media (max-width: 1024px) {
+  .movable-image {
+    width: 8vw;
+    height: 8vw;
+  }
+  #timer, #score {
+    font-size: 1.8rem;
+    padding: 8px 20px;
+  }
+  #game-container {
+    height: calc(100vh - 120px);
+  }
+  #status-bar {
+    width: 90vw;
+    font-size: 4vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .movable-image {
+    width: 10vw;
+    height: 10vw;
+  }
+  #timer, #score {
+    font-size: 1.2rem;
+    padding: 6px 12px;
+  }
+  #game-container {
+    height: calc(100vh - 100px);
+  }
+  #staus-bar {
+    font-size: 5vw;
+  }
+}
+
+.movable-image {
+  pointer-events: auto; /* or 削除 */
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.2; }
+}

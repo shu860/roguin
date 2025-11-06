@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #E0F7FA;
+  margin: 0;
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: 'Arial', sans-serif;
+}
+
+.container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  max-width: 800px;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  border: 2px solid #406882;
+  padding: 8px 16px;
+  display: inline-block;
+  color: white;
+  background-color: #7FB3D5;
+  white-space: nowrap;
+}
+
+.file-input {
+  margin: 20px;
+}
+
+#imageFile {
+  display: none;
+}
+
+.file-label {
+  font-size: 1.5rem;
+  background-color: #6FB98F;
+  color: white;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.file-label:hover {
+  background-color: #5ea27e;
+}
+
+.image-preview {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.image-box {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  border: 2px dashed #AFB4DB;
+  border-radius: 10px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.image-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: none;
+}
+
+.delete-button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  font-size: 18px;
+  cursor: pointer;
+  display: none;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.button {
+  padding: 20px 40px;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  border: none;
+  background-color: #6FB98F;
+  margin: 0 10px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: #5ea27e;
+}

@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ゲーム結果</title>
+  <link rel="stylesheet" href="result.css" />
+</head>
+<body>
+  <div id="result">
+    <h1><ruby>結果<rt>けっか</rt></ruby>！</h1>
+    <h2 id="final-score">スコア: 0</h2>
+
+    <div id="game-congratulation">
+      <p>すごいよ！よく<ruby>頑張<rt>がんば</rt></ruby>ったね！</p>
+    </div>
+
+    <div class="buttons">
+      <a href="eazy.htm">
+        <button class="button retry-button">リトライ</button>
+      </a>
+      <a href="../level.htm">
+        <button class="button back-level-button"><ruby>難易度選択<rt>なんいどせんたく</rt></ruby></button>
+      </a>
+      <a href="../../../../sentaku.html">
+        <button class="button back-home-button">ホーム</button>
+      </a>
+    </div>
+  </div>
+
+  <!-- 効果音 -->
+  <audio id="clickSound" src="kettei.mp3" preload="auto"></audio>
+
+  <!-- JavaScriptファイル読み込み -->
+  <script src="result.js"></script>
+</body>
+</html>

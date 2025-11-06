@@ -1,0 +1,146 @@
+﻿body {
+ background: url("okumono_cards_6.png")no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Comic Sans MS', 'Rounded Mplus 1c', sans-serif;
+  margin: 0;
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: 'Arial', sans-serif;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  flex-direction: column; 
+  margin-top: 45px;
+}
+
+.button {
+  font-size: 2.5rem;
+  background-color: #6FB98E; 
+  color: white;
+  cursor: pointer;
+  border-radius: 20px; 
+  padding: 25px 70px;
+  border: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-bottom: 40px; 
+  outline: none;
+}
+
+.title {
+  font-family: 'Helvetica Neue', 'Arial', sans-serif;
+  font-size: 4rem; 
+  margin-bottom: 20px;
+  padding: 40px 80px;
+  background-color: #ffffff; 
+  color: #007acc; 
+  border-radius: 30px;
+  border: 2px solid #007acc; 
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+  transition: transform 0.3s ease-in-out;
+}
+
+.button, .back-button {
+  font-size: 2.4rem;
+  background-color: #6FB98E; 
+  cursor: pointer;
+  border-radius: 20px; 
+  padding: 30px 75px;
+  border: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+
+.button:hover {
+  background-color: #5ea27e;
+}
+
+.back-button {
+  color: white;
+  background-color: #6FB98E; 
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  padding: 20px 50px;
+  font-size: 2.2rem;
+  text-align: center;
+  border: none;
+  outline: none;
+}
+
+.back-button:hover {
+  background-color: #5ea27e;
+}
+
+.back-button img {
+  width: 30px;
+  height: auto;
+  margin-right: 8px;
+}
+
+.button i, .back-button i {
+  margin-right: 12px;
+  font-size: 2.5rem;
+  vertical-align: middle;
+  transition: transform 0.3s ease;
+}
+
+.button:hover i, .back-button:hover i {
+  transform: translateX(-5px); 
+}
+
+.title {
+  animation: fadeIn 1.5s ease-out;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .button, .back-button {
+    font-size: 1.8rem;
+    padding: 18px 40px;
+  }
+
+  .title {
+    font-size: 2.5rem;
+    padding: 15px 30px;
+  }
+
+  .back-button {
+    right: 10px;
+    bottom: 10px;
+  }
+}
+
+.button:focus, .back-button:focus {
+  outline: 3px solid #ffcc00;
+}
+
+.button, .back-button, .button * {
+  text-decoration: none;
+}
+
+.button:hover i, .back-button:hover i {
+  transform: none;
+}
+
+.button, .back-button {
+  transition: none;
+}

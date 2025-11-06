@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>ゲーム選択画面</title>
+  <link rel="stylesheet" href="sentaku.css">
+  <script defer src="sentaku.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="title">ゲームを<ruby>選択<rt>せんたく</rt></ruby>してください！</div>
+    <div class="buttons">
+      <a href="#" class="button" data-href="nazori/title/nazoriti.html">キャラクターなぞり</a>
+      <a href="#" class="button" data-href="irasuto/irasutotitle/toch.html">イラストタッチ</a>
+      <a href="#" class="button" data-href="sinnkei/taitoru/title.htm"><ruby>神経衰弱<rt>しんけいすいじゃく</rt></ruby></a>
+      <a href="#" class="button" data-href="guru/guruti/guruguru.html">ぐるぐるアイ</a>
+      <a href="#" class="button" data-href="kakorireki/kakorireki.htm">
+        <img src="kakorireki.png" alt="過去履歴アイコン"
+             style="width:24px; height:24px; vertical-align:middle; margin-right:8px;">
+        <ruby>過去履歴<rt>かこりれき</rt></ruby>
+      </a>
+      <a href="#" class="button guide-btn" data-href="gaido/guide.htm">
+         <img src="guide.png" alt="ガイド" />
+      </a>
+      <!-- 設定ボタン（歯車アイコンのみ） -->
+      <a href="#" class="button setting-btn" data-href="設定/set.htm">
+        <img src="set.png" alt="設定" class="icon">
+      </a>
+    </div>
+    <audio id="clickSound" src="kettei.mp3" preload="auto"></audio>
+    <audio id="coinSound" src="coin.mp3" preload="auto"></audio>
+  </div>
+</body>
+</html>

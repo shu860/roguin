@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="initial-scale=1.0" />
+  <title>神経衰弱 ファイルで選択</title>
+  <link rel="stylesheet" href="fail-select.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="title">ファイルから<ruby>画像<rt>がぞう</rt></ruby>を<ruby>選択<rt>せんたく</rt></ruby>してください</div>
+
+    <div class="file-input">
+      <label for="imageFile" class="file-label">
+        <ruby>画像<rt>がぞう</rt></ruby>を<ruby>選択<rt>せんたく</rt></ruby>
+      </label>
+      <input type="file" id="imageFile" accept="image/*" multiple />
+    </div>
+
+    <div class="image-preview" id="previewContainer">
+      <div class="image-box">
+        <img id="preview0" src="" alt="画像1" />
+        <button class="delete-button" onclick="deleteImage(0)">×</button>
+      </div>
+      <div class="image-box">
+        <img id="preview1" src="" alt="画像2" />
+        <button class="delete-button" onclick="deleteImage(1)">×</button>
+      </div>
+      <div class="image-box">
+        <img id="preview2" src="" alt="画像3" />
+        <button class="delete-button" onclick="deleteImage(2)">×</button>
+      </div>
+      <div class="image-box">
+        <img id="preview3" src="" alt="画像4" />
+        <button class="delete-button" onclick="deleteImage(3)">×</button>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <a href="../../神経衰弱/タイトル画面/難易度選択画面/nanido.htm" class="button">
+        ゲーム<ruby>開始<rt>かいし</rt></ruby>
+      </a>
+      <a href="../set.htm" class="button"><ruby>戻<rt>もど</rt></ruby>る</a>
+    </div>
+
+    <audio id="clickSound" src="kettei.mp3" preload="auto"></audio>
+  </div>
+
+  <script src="fail-select.js"></script>
+</body>
+</html>

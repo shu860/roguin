@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>ガイド</title>
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="guide.js"></script>
+</head>
+<body>
+  <div class="container">
+
+    <!-- 四隅のボタン -->
+    <a href="#" class="corner-btn top-left" data-game="character">キャラクターなぞり</a>
+    <a href="#" class="corner-btn top-right" data-game="illustration">イラストタッチ</a>
+    <a href="#" class="corner-btn bottom-right" data-game="guruguru">ぐるぐるアイ</a>
+    <a href="#" class="corner-btn bottom-left" data-game="shinkeisuijaku">神経衰弱</a>
+
+    <!-- 過去履歴ボタン -->
+    <a href="#" class="corner-btn kakorireki-btn" data-game="kakorireki">過去履歴</a>
+
+    <!-- 名前登録ボタン（中央） -->
+    <a href="#" class="corner-btn nametouroku-btn" data-game="nametouroku">名前登録</a>
+
+    <!-- 設定ボタン（右下端、文字表示） -->
+    <a href="#" class="corner-btn setting-btn" data-game="setting">設定</a>
+
+    <!-- 中央下の戻るボタン -->
+    <a href="../sentaku.html" class="back-btn">戻る</a>
+
+    <!-- ガイドモーダル -->
+    <div id="guideModal" class="guide-modal">
+      <div class="guide-content">
+        <button class="nav-btn prev-btn" id="prevBtn">←</button>
+        <button class="nav-btn next-btn" id="nextBtn">→</button>
+
+        <div class="guide-text" id="guideText"></div>
+        <div class="dots" id="dots"></div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

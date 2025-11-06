@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>キャラクターなぞり ゲーム画面</title>
+  <link rel="stylesheet" href="muzunazori.css" />
+  <script defer src="muzunazori .js"></script>
+</head>
+<body oncontextmenu="return false">
+
+  <!-- ステータスバー -->
+  <div id="status-bar">
+    <div id="timer">60</div>
+    <div id="score">スコア: 0</div>
+  </div>
+
+  <!-- ゲームコンテナ -->
+  <div id="game-container">
+
+    <!-- ゲーム終了メッセージ -->
+    <div id="end-message" class="hidden">
+      <div id="end-message-box">
+        <h1>終了！！！</h1>
+        <p><span id="final-score"></span></p>
+      </div>
+    </div>
+
+    <!-- 画像表示エリア -->
+    <div id="image-container"></div>
+  </div>
+
+  <div id="countdown" style="display: none;">3</div>
+
+  <!-- 効果音 -->
+  <audio id="score-sound" src="nazorikyoku.mp3" preload="auto"></audio>
+
+</body>
+</html>

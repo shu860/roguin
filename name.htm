@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="initial-scale=1.0" />
+  <title>名前入力画面</title>
+  <link rel="stylesheet" href="name.css" type="text/css">
+  <script defer src="name.js"></script>
+</head>
+<body>
+
+  <!-- 初期登録ボタン -->
+  <button id="registrationBtn" class="registrationButton">初期登録</button>
+
+  <div class="container">
+    <h1 class="title">
+      <ruby>名前<rt>なまえ</rt></ruby>とパスワードを入力してください
+    </h1>
+
+    <!-- 入力欄1 -->
+    <input type="text" id="nameInput" placeholder="名前を入力" />
+
+    <!-- 入力欄2 -->
+    <input type="text" id="nicknameInput" placeholder="パスワードを入力" />
+
+    <!-- 画像 -->
+    <img src="b.png" alt="かわいい" class="dog" />
+
+    <!-- 決定ボタン -->
+    <div class="buttons">
+      <button id="confirmBtn" class="button">決定</button>
+    </div>
+
+    <!-- 効果音 -->
+    <audio id="clickSound" src="kettei.mp3" preload="auto"></audio>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="initial-scale=1.0" />
+  <title>イラストタッチ　ファイルで選択</title>
+  <link rel="stylesheet" href="fail-select.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="title">ファイルから<ruby>画像<rt>がぞう</rt></ruby>を<ruby>選択<rt>せんたく</rt></ruby>してください</div>
+
+    <!-- 画像選択ボタン -->
+    <div class="file-input">
+      <label for="imageFile" class="file-label"><ruby>画像<rt>がぞう</rt></ruby>を<ruby>選択<rt>せんたく</rt></ruby></label>
+      <input type="file" id="imageFile" accept="image/*">
+    </div>
+
+    <!-- プレビュー画像 -->
+    <div class="image-preview">
+      <div class="image-box">
+        <img id="preview" src="" alt="画像1" />
+        <button class="delete-button" onclick="deleteImage()">×</button>
+      </div>
+    </div>
+
+    <!-- ボタンたち -->
+    <div class="buttons">
+      <a href="../../キャラクターなぞり/タイトル画面/難易度選択/Difficulty selection.html">
+        <button class="button">ゲーム<ruby>開始<rt>かいし</rt></ruby></button>
+      </a>
+      <a href="../set.htm"><button class="button"><ruby>戻<rt>もど</rt></ruby>る</button></a>
+    </div>
+  </div>
+
+  <audio id="clickSound" src="kettei.mp3" preload="auto"></audio>
+  <script src="fail-select.js"></script>
+
+</body>
+</html>

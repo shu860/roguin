@@ -1,0 +1,173 @@
+body {
+  background: url("png/game.png")no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Comic Sans MS', 'Rounded Mplus 1c', sans-serif;
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  touch-action: manipulation;
+}
+
+.modal {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 1s ease-out;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 80%;
+}
+
+#game-box {
+  position: relative;
+  width: 90vmin;
+  height: 90vmin;
+  max-width: 700px;
+  max-height: 700px;
+  background: white;
+  background-size: cover;
+
+  border: 8px double #ff80ab;
+  border-radius: 30px;
+  box-shadow: 0 0 25px rgba(255, 192, 203, 0.7),
+              inset 0 0 15px rgba(255, 182, 193, 0.5);
+  overflow: hidden;
+  z-index: 1;
+}
+
+.image {
+  position: absolute;
+  width: 10vmin;
+  height: 10vmin;
+  transition: opacity 1s ease;
+  cursor: pointer;
+}
+
+@keyframes fadeOutScale {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+.image.fade-out {
+  animation: fadeOutScale 0.5s ease-out forwards;
+}
+
+#score, #time {
+  font-size: 3vmin;
+  position: absolute;
+  top: 10px;
+  padding: 0.8vmin 2vmin;
+  border-radius: 30px;
+  background: #fff3cd;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+  font-weight: bold;
+  z-index: 20;
+}
+
+#score {
+  left: 20%;
+}
+
+#time {
+  right: 10%;
+}
+
+#game-over-message {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 6vmin;
+  color: #ff4081;
+  font-weight: bold;
+  background: #fff5f8;
+  padding: 4vmin 6vmin;
+  border: 5px dashed #ff80ab;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.5);
+  z-index: 100;
+  animation: pop 0.6s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.5) translate(-50%, -50%); opacity: 0; }
+  100% { transform: scale(1) translate(-50%, -50%); opacity: 1; }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+  75% { transform: translateX(-3px); }
+}
+
+.image.explode {
+  animation: explodeAnimation 1s ease-out forwards;
+}
+
+@keyframes explodeAnimation {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.8); opacity: 0.7; }
+  100% { transform: scale(3); opacity: 0; }
+}
+
+body, .image {
+  user-select: none;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.countdown-animate {
+  animation: countdownPop 0.3s ease;
+}
+
+@keyframes countdownPop {
+  0% { transform: scale(1); opacity: 0; }
+  50% { transform: scale(1.5); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+.tap-effect-ripple {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 105, 180, 0.6);
+  border-radius: 50%;
+  transform: scale(0);
+  animation: rippleExpand 0.5s ease-out forwards;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+@keyframes rippleExpand {
+  0% {
+    transform: scale(0);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(2.5);
+    opacity: 0;
+  }
+}

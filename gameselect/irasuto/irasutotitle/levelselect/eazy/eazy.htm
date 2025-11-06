@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>かんたん</title>
+  <link rel="stylesheet" href="eazy.css" />
+</head>
+<body>
+  <div id="instructions" class="modal" style="display:none;">
+    <div class="modal-content">
+      <h2><ruby>遊<rt>あそ</rt></ruby>び<ruby>方<rt>かた</rt></ruby></h2>
+      <p><ruby>画面<rt>がめん</rt></ruby>に<ruby>出<rt>で</rt></ruby>てくるイラストをタップして<ruby>消<rt>け</rt></ruby>そう！</p>
+      <p>40<ruby>秒間<rt>びょうかん</rt></ruby>で<ruby>何個消<rt>なんこけ</rt></ruby>せるか<ruby>挑戦<rt>ちょうせん</rt></ruby>しよう！</p>
+      <div id="countdown" style="font-size: 48px; margin-top: 20px;"></div>
+      <p style="margin-top:20px; font-size:20px;">※どこかをタップするとスタート！</p>
+    </div>
+  </div>
+
+  <div id="score">0</div>
+  <div id="time">40</div>
+
+  <div id="game-box"></div>
+
+  <audio id="click-sound" src="sounds/8bit.mp3" preload="auto"></audio>
+  <audio id="explosion-sound" src="sounds/big-explosion_Audio Trimmer.mp3" preload="auto"></audio>
+  <audio id="bgm" src="sounds/backbgm.mp3" preload="auto" loop></audio>
+
+  <script src="eazy.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>神経衰弱ゲーム</title>
+  <link rel="stylesheet" href="ka-do.css" />
+</head>
+<body>
+  <h1><ruby>神経衰弱<rt>しんけいすいじゃく</rt></ruby>ゲーム</h1>
+
+  <!-- スタートボタン -->
+  <button id="start-btn">スタート</button>
+
+  <!-- カウントダウン -->
+  <div id="countdown"></div>
+
+  <!-- コメント表示 -->
+  <div id="comment"></div>
+  <div id="result-comment"></div>
+
+  <!-- ステータスバー -->
+  <div id="status-bar">
+    <span id="timer"><ruby>残<rt>のこ</rt></ruby>り<ruby>時間<rt>じかん</rt></ruby>: 60<ruby>秒<rt>びょう</rt></ruby></span> |
+    <span id="score">ペア<ruby>数<rt>すう</rt></ruby>: 0</span>
+  </div>
+
+  <!-- カード配置 -->
+  <div class="card-container"></div>
+
+  <!-- ?? BGM -->
+  <audio id="bgm" loop>
+    <source src="guutara2.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- カードめくり効果音 -->
+  <audio id="flip-sound">
+    <source src="mekuru.mp3" type="audio/mp3">
+  </audio>
+
+  <script src="ka-do.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>神経衰弱ゲーム（対戦モード）</title>
+  <link rel="stylesheet" href="taisen.css" />
+</head>
+<body>
+  <h1><ruby>神経衰弱<rt>しんけいすいじゃく</rt></ruby>ゲーム（対戦モード）</h1>
+
+  <div id="countdown"></div>
+  
+  <div id="comment"></div>
+
+  <div id="status-bar">
+    <span id="score">
+      プレイヤー1: 0 ペア&nbsp;&nbsp;|&nbsp;&nbsp;プレイヤー2: 0 ペア<br />
+      現在のターン: プレイヤー1
+    </span>
+  </div>
+
+  <div class="card-container"></div>
+
+  
+  <audio id="bgm" loop>
+    <source src="guutara2.mp3" type="audio/mp3">
+  </audio>
+
+  
+  <audio id="flip-sound">
+    <source src="mekuru.mp3" type="audio/mp3">
+  </audio>
+
+  <script src="taisen.js"></script>
+</body>
+</html>

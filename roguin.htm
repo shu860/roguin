@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>初回ログイン画面</title>
+  <link rel="stylesheet" href="roguin.css" />
+  <script defer src="roguin.js"></script>
+</head>
+<body>
+  <div class="login-container">
+    <h2>初回ログイン</h2>
+    <form id="firstLoginForm" onsubmit="return validateForm(event)">
+      <label for="username">ユーザー名</label>
+      <input type="text" id="username" name="username" required />
+
+      <label for="password">パスワード</label>
+      <input type="password" id="password" name="password" required />
+
+      <label for="confirmPassword">パスワード確認</label>
+      <input type="password" id="confirmPassword" name="confirmPassword" required />
+      <div id="errorMsg" class="error">パスワードが一致しません。</div>
+
+      <button type="submit">登録</button>
+    </form>
+  </div>
+
+</body>
+</html>

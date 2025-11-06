@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>スコア履歴</title>
+  <link rel="stylesheet" href="kakorireki.css">
+</head>
+<body>
+
+  <h1>ゲームスコア履歴</h1>
+
+  <!-- ユーザー名表示エリア -->
+  <div id="username" class="username-display"></div>
+
+  <div class="score-box top-right">
+   <div class="difficulty-buttons">
+     <button class="difficulty-btn" data-game="ぐるぐるアイ" data-level="easy">簡単</button>
+     <button class="difficulty-btn" data-game="ぐるぐるアイ" data-level="normal">普通</button>
+     <button class="difficulty-btn" data-game="ぐるぐるアイ" data-level="hard">難しい</button>
+   </div>
+
+    <h2>ぐるぐるアイ</h2>
+    <div class="max-score" id="maxScore1">最高スコア: --</div>
+    <table id="scoreTable1">
+      <thead>
+        <tr>
+          <th>スコア</th>
+          <th>プレイ日時</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- JavaScriptで挿入されます -->
+      </tbody>
+    </table>
+  </div>
+
+  <div class="score-box top-left">
+
+   <div class="difficulty-buttons">
+     <button class="difficulty-btn" data-game="キャラクターなぞり" data-level="easy">簡単</button>
+     <button class="difficulty-btn" data-game="キャラクターなぞり" data-level="normal">普通</button>
+     <button class="difficulty-btn" data-game="キャラクターなぞり" data-level="hard">難しい</button>
+   </div>
+
+    <h2>キャラクターなぞり</h2>
+    <div class="max-score" id="maxScore2">最高スコア: --</div>
+    <table id="scoreTable2">
+      <thead>
+        <tr>
+          <th>スコア</th>
+          <th>プレイ日時</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- JavaScriptで挿入されます -->
+      </tbody>
+    </table>
+  </div>
+
+  <div class="score-box bottom-right">
+   <div class="difficulty-buttons">
+     <button class="difficulty-btn" data-game="イラストタッチ" data-level="easy">簡単</button>
+     <button class="difficulty-btn" data-game="イラストタッチ" data-level="normal">普通</button>
+     <button class="difficulty-btn" data-game="イラストタッチ" data-level="hard">難しい</button>
+   </div>
+
+    <h2>イラストタッチ</h2>
+    <div class="max-score" id="maxScore3">最高スコア: --</div>
+    <table id="scoreTable3">
+      <thead>
+        <tr>
+          <th>スコア</th>
+          <th>プレイ日時</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- JavaScriptで挿入されます -->
+      </tbody>
+    </table>
+  </div>
+
+  <div class="score-box bottom-left">
+   <div class="difficulty-buttons">
+     <button class="difficulty-btn" data-game="神経衰弱" data-level="easy">簡単</button>
+     <button class="difficulty-btn" data-game="神経衰弱" data-level="normal">普通</button>
+     <button class="difficulty-btn" data-game="神経衰弱" data-level="hard">難しい</button>
+   </div>
+   
+    <h2>神経衰弱</h2>
+    <div class="max-score" id="maxScore4">最高スコア: --</div>
+    <table id="scoreTable4">
+      <thead>
+        <tr>
+          <th>スコア</th>
+          <th>プレイ日時</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- JavaScriptで挿入されます -->
+      </tbody>
+    </table>
+  </div>
+
+  <div class="buttons">
+    <a href="../sentaku.html" class="back-button" id="backButton">
+      <img src="back.png" alt="戻る">
+      <ruby>戻<rt>もど</rt></ruby>る
+    </a>
+  </div>
+
+  <script src="kakorireki.js"></script>
+</body>
+</html>

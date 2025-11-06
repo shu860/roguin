@@ -1,0 +1,38 @@
+﻿<!-- result.html -->
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>対戦モード リザルト画面</title>
+  <link rel="stylesheet" href="trizaruto.css">
+  <style>
+    body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+    .result { font-size: 1.5rem; }
+    .winner { font-weight: bold; font-size: 2rem; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1> ゲーム結果 </h1>
+  <div class="result" id="resultDisplay"></div>
+
+  <div class="button-container">
+    <button onclick="window.location.href='taisen.htm'">リトライ</button>
+  <button onclick="window.location.href='../../../../sentaku.html'">ホームへ</button>
+
+
+  <script>
+    // localStorageからスコアを取得
+    const player1Score = localStorage.getItem('player1Score');
+    const player2Score = localStorage.getItem('player2Score');
+    const winner = localStorage.getItem('winner');
+
+    const resultDisplay = document.getElementById('resultDisplay');
+    resultDisplay.innerHTML = `
+      プレイヤー1: ${player1Score} ペア<br/>
+      プレイヤー2: ${player2Score} ペア<br/>
+      <div class="winner">${winner}</div>
+    `;
+  </script>
+  <script src="trizaruto.js"></script>
+</body>
+</html>

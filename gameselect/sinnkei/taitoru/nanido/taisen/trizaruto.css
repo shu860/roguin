@@ -1,0 +1,73 @@
+/* result.css */
+
+/* 全体の背景と基本スタイル */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #fceabb, #f8b500);
+  color: #333;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* タイトル */
+h1 {
+  font-size: 2.5em;
+  color: #fff;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px #555;
+}
+
+/* 結果表示の白い枠 */
+.result {
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 30px;
+  border-radius: 10px;
+  font-size: 1.4em;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* 勝者メッセージの強調 */
+.winner {
+  font-size: 2em;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #d43f3a;
+}
+
+/* プレイヤー名に色を付ける */
+.player1 {
+  color: #007bff; /* 青 */
+  font-weight: bold;
+}
+.player2 {
+  color: #ff6600; /* オレンジ */
+  font-weight: bold;
+}
+
+/* ボタン全体の配置 */
+.button-container {
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* ボタンデザイン */
+.button-container button {
+  margin: 10px;
+  padding: 15px 30px;
+  font-size: 1.2em;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  min-width: 200px;
+}
+
+/* ボタンのホバー時アニメーション */
+.button-container button:hover {
+  background-color: #357ab8;
+  transform: scale(1.05);
+}
